@@ -1,0 +1,11 @@
+{
+  "name": "พอดีมือ (Pordee Mue)",
+  "short_name": "พอดีมือ",
+  "description": "ช่วยเลือกเมนูไทย & กะสัดส่วนด้วยฝ่ามือตัวเอง ไม่ต้องชั่ง ไม่ต้องถ่ายรูป (@pordeemue)",
+  "start_url": "/pordee-mue/",
+  "scope": "/pordee-mue/",
+  "display": "standalone",
+  "background_color": "#163626",
+  "theme_color": "#163626",
+  "orientation": "portrait"
+}
